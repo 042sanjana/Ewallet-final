@@ -191,7 +191,7 @@ git --version
 # 📥 Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/Ewallet-final.git
+git clone https://github.com/042sanjana/Ewallet-final.git
 ```
 
 Navigate to the project:
